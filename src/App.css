@@ -1,0 +1,50 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #f8f8f8;
+}
+.links{
+    display: flex;
+    gap: 15px;
+    style: none;
+    margin: 0;
+    padding: 0;
+        list-style: none;
+
+}
+.main{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px;
+}
+.hero-content{
+    max-width: 600px;
+    padding: 20px;
+}
+.hero-img img{
+    width: 400px;
+    height: auto;
+}
+button{
+    padding: 10px 20px;
+    margin: 10px 10px 10px 0;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button.btn{
+    background-color: #28a745;
+}
+button.ctbtn{
+    background-color: transparent;
+    border: 1px solid #007bff;
+    color: #007bff
+}
+button.login-btn{
+    background-color: #ad3b3b;
+}
